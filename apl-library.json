@@ -1,0 +1,20 @@
+{
+  "name": "mcp_html_uploader",
+  "package": "mcp-html-uploader",
+  "version": "1.0.0",
+  "title": "مكتبة mcp_html_uploader للغة APL",
+  "description": "مكتبة mcp_html_uploader للغة APL. كلمات عربية للغة APL تلف حزمة mcp_html_uploader.",
+  "entry": "mcp_html_uploader_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mcp-html-uploader"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mcp_html_uploader"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mcp_html_uploader"
+}
