@@ -1,3 +1,5 @@
+Last updated: 2026-12-29
+
 # مكتبة mcp_html_uploader للغة APL
 
 مكتبة mcp_html_uploader للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mcp_html_uploader`.
